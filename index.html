@@ -7,390 +7,285 @@
   <meta name="description" content="Independent dog, portrait, couples, and fine art photography in Cleveland, Ohio. Made to live on walls.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@0,9..144,200..400;1,9..144,200..400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
+  <!-- Minimal Transparent Header matching live site -->
   <header class="site-header" id="top">
-    <div class="header-inner">
-      <a href="#top" class="wordmark" aria-label="Chris Eicher Photography Home">
-        Chris Eicher
-      </a>
+    <a href="#top" class="brand-mark" aria-label="Chris Eicher Photography Home">
+      <span class="brand-script">Chris Eicher</span>
+      <span class="brand-sub">PHOTOGRAPHY</span>
+    </a>
 
-      <nav class="main-nav" aria-label="Primary">
-        <a href="#top" class="is-active">Home</a>
-        <a href="#experiences">Experiences</a>
-        <a href="#portfolio">Portfolio</a>
-        <a href="#prints">Print Collection</a>
-        <a href="#journal">Journal</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </nav>
+    <div class="header-right">
+      <button class="bag-btn" type="button" aria-label="Shopping bag, 0 items">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+          <path d="M6 7h12l1 13H5L6 7z"/>
+          <path d="M9 7V5a3 3 0 0 1 6 0v2"/>
+        </svg>
+        <span>0</span>
+      </button>
 
-      <div class="header-actions">
-        <button class="cart-link" type="button" aria-label="Shopping cart, 0 items">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-            <path d="M6 7h12l1 13H5L6 7z"/>
-            <path d="M9 7V5a3 3 0 0 1 6 0v2"/>
-          </svg>
-          <span class="cart-count">0</span>
-        </button>
-
-        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-    </div>
-
-    <div class="mobile-menu" id="mobile-menu" hidden>
-      <nav aria-label="Mobile">
-        <a href="#top">Home</a>
-        <a href="#experiences">Experiences</a>
-        <a href="#portfolio">Portfolio</a>
-        <a href="#prints">Print Collection</a>
-        <a href="#journal">Journal</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </nav>
+      <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-drawer">
+        <span></span>
+        <span></span>
+      </button>
     </div>
   </header>
 
+  <!-- Minimal Full-Screen Drawer -->
+  <div class="nav-drawer" id="nav-drawer" hidden>
+    <div class="drawer-top">
+      <span class="brand-script drawer-brand">Chris Eicher</span>
+      <button class="drawer-close" type="button" aria-label="Close menu">Close</button>
+    </div>
+    <nav class="drawer-nav" aria-label="Primary">
+      <a href="#top">Home</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#prints">Print Collection</a>
+      <a href="#journal">Journal</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="drawer-foot">
+      <a href="mailto:Chriseicher@ceicherphoto.com">Chriseicher@ceicherphoto.com</a>
+      <a href="tel:3309317008">330-931-7008</a>
+    </div>
+  </div>
+
   <main>
 
-    <!-- 01 Hero -->
-    <section class="hero surface-cream">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <h1 class="hero-title">
-            <span class="hero-name">CHRIS<br>EICHER</span>
-            <span class="hero-sub">Photography</span>
-          </h1>
+    <!-- 01 Centered Typographic Hero (his exact calm signature opening) -->
+    <section class="hero">
+      <div class="hero-inner">
+        <h1 class="hero-wordmark">CHRIS EICHER</h1>
+        <p class="hero-serif">Photography</p>
+        <p class="hero-location">Cleveland, OH</p>
+      </div>
+      <a href="#philosophy" class="scroll-cue" aria-label="Scroll down">↓</a>
+    </section>
 
-          <p class="hero-lead">
-            Cleveland, Ohio. Portraits and fine art photographs made to earn their place over time.
-          </p>
-
-          <div class="hero-actions">
-            <a href="#experiences" class="btn btn-primary">Explore the Experiences</a>
-            <a href="#portfolio" class="arrow-link" aria-label="Scroll to Selected Work">
-              Selected Work <span aria-hidden="true">↓</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="hero-media">
-          <div class="hero-panel" aria-hidden="true"></div>
-          <figure class="hero-figure" data-parallax="hero">
-            <img src="assets/hero-bulldog.jpg" alt="Studio portrait of an English bulldog seated in soft directional light" width="900" height="1200">
-          </figure>
-        </div>
+    <!-- 02 Centered Philosophy Statement -->
+    <section class="philosophy" id="philosophy">
+      <div class="narrow">
+        <p class="philosophy-text">
+          Photography has never been more common. We carry cameras everywhere, yet most photographs disappear into a camera roll, never to be seen again. The ones that matter live a different life. They find their way onto walls, become part of a home, and years later remind us of a moment we didn't know we'd miss. That's the kind of photograph I want to create. Not one that simply looks good today, but one that earns its place over time.
+        </p>
       </div>
     </section>
 
-    <!-- 02 Selected Work -->
-    <section class="section surface-charcoal" id="portfolio">
+    <!-- 03 Full-Bleed Dark Visual Break (dramatic contrast on pure dark) -->
+    <section class="full-bleed-break" aria-label="Featured studio portrait">
+      <div class="break-frame">
+        <img src="assets/hero-bulldog.jpg" alt="Studio portrait of an English bulldog seated against a deep oxblood-charcoal plaster wall">
+      </div>
+    </section>
+
+    <!-- 04 A Thoughtful Experience (2-column live metrics) -->
+    <section class="thoughtful" id="about">
       <div class="container">
-        <div class="work-grid">
-          <div class="work-intro">
-            <h2 class="editorial-heading">Selected<br><em>Work</em></h2>
-            <p class="body-copy">
-              Quiet studies in light, character, and architecture across Cleveland and the Midwest.
+        <h2 class="section-serif centered">A Thoughtful Experience</h2>
+        <div class="metrics-two">
+          <div class="metric-block">
+            <span class="metric-figure">60 Plus</span>
+            <p class="metric-cap">MINUTES PER SESSION</p>
+            <p class="metric-desc">
+              Every experience includes a minimum of 60 minutes. If we need more time to create the right photographs, we keep going at no additional cost.
             </p>
-            <a href="#prints" class="text-link">View the Portfolio <span aria-hidden="true">→</span></a>
           </div>
 
-          <div class="work-mosaic">
-            <figure class="work-item work-item-tall">
-              <div class="img-frame ratio-3-4">
-                <img src="assets/work-architecture.jpg" alt="Minimalist monochrome photograph of a Midwest limestone facade in diagonal shadow" loading="lazy">
-              </div>
-              <figcaption>Architectural Studies</figcaption>
-            </figure>
+          <div class="metric-block">
+            <span class="metric-figure">20 Plus</span>
+            <p class="metric-cap">EDITED PHOTOGRAPHS</p>
+            <p class="metric-desc">
+              Every experience includes a minimum of 20 professionally edited, high-resolution digital photographs. Every image meeting my artistic and technical standards is included, even beyond the guaranteed minimum.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-            <div class="work-stack">
-              <figure class="work-item">
-                <div class="img-frame ratio-3-4">
-                  <img src="assets/work-portrait.jpg" alt="Studio portrait of a woman in a dark wool turtleneck in soft window light" loading="lazy">
-                </div>
-                <figcaption>Individual Portraits</figcaption>
-              </figure>
-
-              <figure class="work-item">
-                <div class="img-frame ratio-3-4">
-                  <img src="assets/work-pet.jpg" alt="Fine art portrait of a greyhound in soft directional light against an olive plaster wall" loading="lazy">
-                </div>
-                <figcaption>Pet Portraits</figcaption>
-              </figure>
+    <!-- 05 Dark Charcoal 3-Column Services (completing his live "Coming Soon" cards) -->
+    <section class="services-band" id="experiences">
+      <div class="container">
+        <div class="services-grid">
+          <article class="service-card">
+            <h3 class="service-title">Pet Portraits - $300</h3>
+            <div class="service-photo">
+              <img src="assets/work-pet.jpg" alt="Fine art studio portrait of a greyhound in soft window light" loading="lazy">
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 03 The Experiences -->
-    <section class="section surface-cream" id="experiences">
-      <div class="container">
-        <div class="section-head">
-          <h2 class="editorial-heading">The <em>Experiences</em></h2>
-          <p class="section-note">Unrushed studio sessions designed around who is in front of the lens.</p>
-        </div>
-
-        <div class="experiences-grid">
-          <div class="experiences-visual">
-            <div class="img-frame ratio-3-4 exp-preview-wrap">
-              <img src="assets/work-pet.jpg" alt="Pet portrait preview" class="exp-preview is-visible" data-exp-img="pet" loading="lazy">
-              <img src="assets/work-portrait.jpg" alt="Individual portrait preview" class="exp-preview" data-exp-img="individual" loading="lazy">
-              <img src="assets/exp-couples.jpg" alt="Couples portrait preview" class="exp-preview" data-exp-img="couples" loading="lazy">
+            <div class="service-body">
+              <p>Celebrate your dog's unique personality with a relaxed, professionally guided studio portrait experience. Whether your companion is playful, curious, or calm, every session creates images that reflect who they are.</p>
+              <a href="#contact" class="service-btn">More Information</a>
             </div>
-          </div>
+          </article>
 
-          <div class="experiences-list" role="list">
-            <a href="#contact" class="exp-row is-active" data-exp-trigger="pet" role="listitem">
-              <img src="assets/work-pet.jpg" alt="" class="exp-mobile-thumb" loading="lazy">
-              <div class="exp-row-main">
-                <div class="exp-row-top">
-                  <span class="exp-num">01</span>
-                  <h3 class="exp-title">Pet Portraits</h3>
-                  <span class="exp-price">$300</span>
-                </div>
-                <p class="exp-desc">A relaxed, guided studio session built around your dog's real temperament.</p>
-              </div>
-              <span class="exp-arrow" aria-hidden="true">→</span>
-            </a>
+          <article class="service-card">
+            <h3 class="service-title">Portraits - $300</h3>
+            <div class="service-photo">
+              <img src="assets/work-portrait.jpg" alt="Editorial portrait of a woman in a dark wool turtleneck" loading="lazy">
+            </div>
+            <div class="service-body">
+              <p>Be serious. Be quiet. Be loud. Just don't be someone else. Your portrait experience is designed to reflect your real personality, not a trend, not a template, and never a version of yourself that isn't genuine.</p>
+              <a href="#contact" class="service-btn">More Information</a>
+            </div>
+          </article>
 
-            <a href="#contact" class="exp-row" data-exp-trigger="individual" role="listitem">
-              <img src="assets/work-portrait.jpg" alt="" class="exp-mobile-thumb" loading="lazy">
-              <div class="exp-row-main">
-                <div class="exp-row-top">
-                  <span class="exp-num">02</span>
-                  <h3 class="exp-title">Individual Portraits</h3>
-                  <span class="exp-price">$300</span>
-                </div>
-                <p class="exp-desc">Portraits that look like you on an honest day, not a trend or a template.</p>
-              </div>
-              <span class="exp-arrow" aria-hidden="true">→</span>
-            </a>
-
-            <a href="#contact" class="exp-row" data-exp-trigger="couples" role="listitem">
-              <img src="assets/exp-couples.jpg" alt="" class="exp-mobile-thumb" loading="lazy">
-              <div class="exp-row-main">
-                <div class="exp-row-top">
-                  <span class="exp-num">03</span>
-                  <h3 class="exp-title">Couples</h3>
-                  <span class="exp-price">$300</span>
-                </div>
-                <p class="exp-desc">Quiet, natural photographs centered on the ease between two people.</p>
-              </div>
-              <span class="exp-arrow" aria-hidden="true">→</span>
-            </a>
-          </div>
+          <article class="service-card">
+            <h3 class="service-title">Couples - $300</h3>
+            <div class="service-photo">
+              <img src="assets/exp-couples.jpg" alt="Quiet editorial portrait of a couple near a studio window" loading="lazy">
+            </div>
+            <div class="service-body">
+              <p>Quiet, honest photographs built around the ease between two people. No stiff poses or forced direction, just natural light, space to settle in, and images that still feel true years later.</p>
+              <a href="#contact" class="service-btn">More Information</a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- 04 Behind the Photograph -->
-    <section class="section surface-oxblood" id="philosophy">
-      <div class="container philosophy-grid">
-        <div class="philosophy-media">
-          <figure class="img-frame ratio-3-4 philosophy-main">
-            <img src="assets/hero-bulldog.jpg" alt="Fine art dog portrait in studio light" loading="lazy">
-          </figure>
-          <figure class="img-frame ratio-4-3 philosophy-inset">
-            <img src="assets/behind-detail.jpg" alt="Close-up detail of a dog's eye in warm window light" loading="lazy">
-          </figure>
-        </div>
-
-        <div class="philosophy-copy">
-          <h2 class="editorial-heading">Behind the<br><em>Photograph</em></h2>
-          <p class="narrative-copy">
-            Photography has never been more common. We carry cameras everywhere, yet most photographs disappear into a camera roll, never to be seen again.
-          </p>
-          <p class="narrative-copy">
-            The ones that last live a different life. They find their way onto walls, become part of a home, and years later remind us of a moment we didn't know we'd miss. That is the only kind of photograph worth making.
-          </p>
-          <a href="#about" class="text-link">Explore the Process <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 05 Behind the Camera -->
-    <section class="section surface-cream" id="about">
-      <div class="container camera-grid">
-        <div class="camera-copy">
-          <span class="quote-mark" aria-hidden="true">“</span>
-          <p class="statement-copy">
-            The portraits you treasure most aren't the ones where you looked perfect. They're the ones where you looked real.
-          </p>
-          <p class="body-copy muted-copy">
-            Based in North Olmsted and working across Greater Cleveland, Chris Eicher photographs dogs, individuals, couples, and the quiet geometry of everyday places. Every session moves at a calm pace with room to settle in.
-          </p>
-          <div class="signature-block">
-            <span class="signature-script">Chris Eicher</span>
-          </div>
-          <a href="#contact" class="text-link">Get to Know Me <span aria-hidden="true">→</span></a>
-        </div>
-
-        <div class="camera-media">
-          <div class="camera-panel" aria-hidden="true"></div>
-          <figure class="img-frame ratio-3-4 camera-figure">
-            <img src="assets/chris-portrait.jpg" alt="Monochrome editorial portrait of a photographer holding a rangefinder camera" loading="lazy">
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- 06 The Standard (real live site metrics, zero invented testimonials) -->
-    <section class="section surface-charcoal">
+    <!-- 06 Editorial Pull Quote (his exact calm stacked serif moment) -->
+    <section class="quote-band">
       <div class="container">
-        <div class="standard-grid">
-          <div class="standard-item">
-            <span class="standard-value">$300</span>
-            <p class="standard-label">Starting session across Pet, Individual, and Couples experiences.</p>
-          </div>
-          <div class="standard-item">
-            <span class="standard-value">60+</span>
-            <p class="standard-label">Minutes per session. If the right photograph needs more time, we keep going.</p>
-          </div>
-          <div class="standard-item">
-            <span class="standard-value">20+</span>
-            <p class="standard-label">Professionally edited, high-resolution images delivered from every session.</p>
-          </div>
+        <blockquote class="big-quote">
+          THE GOAL IS NOT PERFECTION.<br>
+          THE GOAL IS SOMETHING<br>
+          WORTH LOOKING AT TWICE.
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- 07 Borderless Rectangular Portfolio Grid (zero captions, thin cream gutters) -->
+    <section class="gallery-band" id="portfolio" aria-label="Selected portfolio">
+      <div class="gallery-grid">
+        <div class="gallery-row row-a">
+          <div class="tile"><img src="assets/print-street.jpg" alt="Lone pedestrian crossing a misty brick avenue" loading="lazy"></div>
+          <div class="tile"><img src="assets/work-architecture.jpg" alt="Monochrome Midwest limestone architecture study" loading="lazy"></div>
+          <div class="tile"><img src="assets/behind-detail.jpg" alt="Close-up detail of a dog's eye in warm window light" loading="lazy"></div>
+        </div>
+        <div class="gallery-row row-b">
+          <div class="tile"><img src="assets/chris-portrait.jpg" alt="Candid monochrome portrait of Chris Eicher holding a rangefinder camera" loading="lazy"></div>
+          <div class="tile"><img src="assets/work-pet.jpg" alt="Fine art greyhound portrait against olive plaster" loading="lazy"></div>
+          <div class="tile"><img src="assets/exp-couples.jpg" alt="Editorial portrait of a couple by a tall window" loading="lazy"></div>
+          <div class="tile"><img src="assets/work-portrait.jpg" alt="Studio portrait of a woman in soft directional light" loading="lazy"></div>
         </div>
       </div>
     </section>
 
-    <!-- 07 The Print Collection -->
-    <section class="section surface-cream" id="prints">
+    <!-- 08 The Print Collection (from Blueprint, styled in his exact quiet calm) -->
+    <section class="prints-band" id="prints">
       <div class="container">
-        <div class="section-head">
-          <h2 class="editorial-heading">The Print <em>Collection</em></h2>
-          <a href="#contact" class="text-link">Explore the Print Collection <span aria-hidden="true">→</span></a>
+        <div class="band-head">
+          <h2 class="section-serif">The Print Collection</h2>
+          <a href="#contact" class="quiet-link">Explore Prints →</a>
         </div>
 
-        <figure class="print-feature">
-          <div class="img-frame ratio-16-9">
-            <img src="assets/print-gallery.jpg" alt="Large framed black-and-white architectural print hanging on a sunlit warm plaster wall" loading="lazy">
-          </div>
-          <figcaption class="print-caption">Fine art archival prints prepared for homes, offices, and quiet rooms.</figcaption>
+        <figure class="prints-hero">
+          <img src="assets/print-gallery.jpg" alt="Large framed black-and-white architectural print hanging on a warm plaster wall" loading="lazy">
         </figure>
 
-        <div class="print-pair">
-          <figure class="work-item">
-            <div class="img-frame ratio-4-3">
-              <img src="assets/work-architecture.jpg" alt="Monochrome architectural study of concrete and shadow" loading="lazy">
+        <div class="prints-subgrid">
+          <a href="#contact" class="print-cat">
+            <div class="print-cat-img">
+              <img src="assets/work-architecture.jpg" alt="Architectural Studies" loading="lazy">
             </div>
-            <figcaption class="pair-caption">
+            <div class="print-cat-row">
               <span>Architectural Studies</span>
-              <span aria-hidden="true">→</span>
-            </figcaption>
-          </figure>
-
-          <figure class="work-item">
-            <div class="img-frame ratio-4-3">
-              <img src="assets/print-street.jpg" alt="Black-and-white street scene of a lone figure crossing a misty avenue" loading="lazy">
+              <span>→</span>
             </div>
-            <figcaption class="pair-caption">
+          </a>
+
+          <a href="#contact" class="print-cat">
+            <div class="print-cat-img">
+              <img src="assets/print-street.jpg" alt="Street &amp; Observations" loading="lazy">
+            </div>
+            <div class="print-cat-row">
               <span>Street &amp; Observations</span>
-              <span aria-hidden="true">→</span>
-            </figcaption>
-          </figure>
+              <span>→</span>
+            </div>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- 08 The Journal -->
-    <section class="section surface-olive" id="journal">
+    <!-- 09 The Journal (Blueprint olive band, calm & uncluttered) -->
+    <section class="journal-band" id="journal">
       <div class="container journal-grid">
-        <div class="journal-lead">
-          <h2 class="editorial-heading">The <em>Journal</em></h2>
-          <figure class="img-frame ratio-4-3 journal-feature-img">
-            <img src="assets/journal-prints.jpg" alt="Archival black-and-white test prints and a brass loupe resting on a linen table" loading="lazy">
-          </figure>
-          <a href="#journal" class="text-link">Explore the Journal <span aria-hidden="true">→</span></a>
+        <div class="journal-photo">
+          <h2 class="section-serif light">The Journal</h2>
+          <div class="journal-img-wrap">
+            <img src="assets/journal-prints.jpg" alt="Archival black-and-white photographic test prints and a brass loupe on linen" loading="lazy">
+          </div>
+          <a href="#journal" class="quiet-link light">Explore the Journal →</a>
         </div>
 
-        <div class="journal-list">
-          <article class="journal-entry">
-            <h3 class="journal-title">Preparing for an Unhurried Dog Portrait Session</h3>
-            <p class="journal-excerpt">A few simple things that help your dog settle into the studio before the camera ever comes up.</p>
-            <a href="#journal" class="arrow-inline">Read Essay <span aria-hidden="true">→</span></a>
+        <div class="journal-entries">
+          <article class="entry">
+            <h3>Preparing for an Unhurried Dog Portrait Session</h3>
+            <p>A few simple things that help your dog settle into the studio before the camera ever comes up.</p>
+            <a href="#journal" class="quiet-link light">Read Essay →</a>
           </article>
 
-          <article class="journal-entry">
-            <h3 class="journal-title">Why Photographs Belong on Walls, Not Hard Drives</h3>
-            <p class="journal-excerpt">Notes on print paper, pacing a room, and choosing one image you still want to live with ten years from now.</p>
-            <a href="#journal" class="arrow-inline">Read Essay <span aria-hidden="true">→</span></a>
+          <article class="entry">
+            <h3>Why Photographs Belong on Walls, Not Hard Drives</h3>
+            <p>Notes on print paper, pacing a room, and choosing one image you still want to live with ten years from now.</p>
+            <a href="#journal" class="quiet-link light">Read Essay →</a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 09 Start a Conversation -->
-    <section class="section surface-cream" id="contact">
-      <div class="container cta-grid">
-        <div class="cta-copy">
-          <h2 class="cta-display">START A<br>CONVERSATION</h2>
-          <p class="body-copy muted-copy">
-            Available for studio sessions in Cleveland and prints shipped nationwide.
-          </p>
-          <div class="hero-actions">
-            <a href="#experiences" class="btn btn-oxblood">Book Your Experience</a>
-            <a href="mailto:Chriseicher@ceicherphoto.com" class="arrow-link">Get in Touch <span aria-hidden="true">→</span></a>
-          </div>
+    <!-- 10 Dark Charcoal Contact Strip (his exact real studio hours & details) -->
+    <section class="contact-strip" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="strip-label">CONTACT ME</p>
+          <p class="strip-line"><a href="mailto:Chriseicher@ceicherphoto.com" class="underline-link">Chriseicher@ceicherphoto.com</a></p>
+          <p class="strip-line"><a href="tel:3309317008">330-931-7008</a></p>
         </div>
 
-        <div class="cta-media">
-          <div class="cta-panel" aria-hidden="true"></div>
-          <figure class="img-frame ratio-3-4 cta-figure">
-            <img src="assets/chris-portrait.jpg" alt="Chris Eicher holding a camera in studio light" loading="lazy">
-          </figure>
+        <div>
+          <p class="strip-label">STUDIO HOURS</p>
+          <p class="strip-line">MON - FRI: 5:30 PM – 11:00 PM</p>
+          <p class="strip-line">SAT &amp; SUN: 9:00 AM – 11:30 PM</p>
+        </div>
+
+        <div>
+          <p class="strip-label">LOCATION</p>
+          <p class="strip-line">North Olmsted, OH, 44070</p>
+          <p class="strip-line">Greater Cleveland Area</p>
         </div>
       </div>
     </section>
 
   </main>
 
-  <!-- Shared Charcoal Footer (no newsletter signup per blueprint) -->
+  <!-- 11 Cream Footer Anchor (repeating his monumental wordmark) -->
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="#top" class="wordmark footer-wordmark">Chris Eicher</a>
-          <p class="footer-meta">Cleveland, OH</p>
-          <p class="footer-meta"><a href="mailto:Chriseicher@ceicherphoto.com">Chriseicher@ceicherphoto.com</a></p>
-          <p class="footer-meta"><a href="tel:3309317008">330-931-7008</a></p>
+      <div class="footer-top">
+        <div class="footer-links">
+          <a href="#experiences" class="book-rule">BOOK AN APPOINTMENT</a>
+          <a href="#contact">ACCESSIBILITY STATEMENT</a>
+          <a href="#contact">TERMS &amp; CONDITIONS</a>
+          <a href="#contact">PRIVACY POLICY</a>
+          <a href="#contact">SHIPPING &amp; RETURNS</a>
         </div>
 
-        <div class="footer-col">
-          <h3 class="footer-heading">Explore</h3>
-          <a href="#experiences">Experiences</a>
-          <a href="#portfolio">Portfolio</a>
-          <a href="#prints">Print Collection</a>
-          <a href="#journal">Journal</a>
-          <a href="#about">About</a>
-          <a href="#contact">Contact</a>
-        </div>
-
-        <div class="footer-col">
-          <h3 class="footer-heading">Information</h3>
-          <a href="#contact">Shipping &amp; Returns</a>
-          <a href="#contact">Privacy Policy</a>
-          <a href="#contact">Terms &amp; Conditions</a>
-          <a href="#contact">Accessibility</a>
-        </div>
-
-        <div class="footer-col">
-          <h3 class="footer-heading">Follow</h3>
-          <a href="https://www.instagram.com/ceicherphoto/" target="_blank" rel="noopener noreferrer">Instagram</a>
-          <a href="https://www.pinterest.com/CeicherPhoto/" target="_blank" rel="noopener noreferrer">Pinterest</a>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/ceicherphoto/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-circle">IG</a>
+          <a href="https://www.pinterest.com/CeicherPhoto/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest" class="social-circle">P</a>
         </div>
       </div>
 
-      <div class="footer-bottom">
-        <span>© 2026 Chris Eicher Photography</span>
-        <a href="#top" class="back-to-top">Back to top <span aria-hidden="true">↑</span></a>
+      <div class="footer-anchor">
+        <p class="footer-wordmark">CHRIS EICHER</p>
+        <p class="footer-serif">Photography</p>
+        <p class="footer-copy">© 2026 Chris Eicher Photography. All Rights Reserved.</p>
       </div>
     </div>
   </footer>
