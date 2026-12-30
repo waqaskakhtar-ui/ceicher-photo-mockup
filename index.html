@@ -33,6 +33,7 @@
         <span></span>
       </button>
     </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
   </header>
 
   <!-- Minimal Full-Screen Drawer -->
@@ -60,10 +61,14 @@
 
     <!-- 01 Centered Typographic Hero (his exact calm signature opening) -->
     <section class="hero">
-      <div class="hero-inner">
-        <h1 class="hero-wordmark">CHRIS EICHER</h1>
-        <p class="hero-serif">Photography</p>
-        <p class="hero-location">Cleveland, OH</p>
+      <div class="hero-inner" data-hero-parallax>
+        <div class="mask-line">
+          <h1 class="hero-wordmark hero-enter">CHRIS EICHER</h1>
+        </div>
+        <div class="mask-line">
+          <p class="hero-serif hero-enter delay-1">Photography</p>
+        </div>
+        <p class="hero-location hero-enter delay-2">Cleveland, OH</p>
       </div>
       <a href="#philosophy" class="scroll-cue" aria-label="Scroll down">↓</a>
     </section>
@@ -71,7 +76,7 @@
     <!-- 02 Centered Philosophy Statement -->
     <section class="philosophy" id="philosophy">
       <div class="narrow">
-        <p class="philosophy-text">
+        <p class="philosophy-text" data-reveal>
           Photography has never been more common. We carry cameras everywhere, yet most photographs disappear into a camera roll, never to be seen again. The ones that matter live a different life. They find their way onto walls, become part of a home, and years later remind us of a moment we didn't know we'd miss. That's the kind of photograph I want to create. Not one that simply looks good today, but one that earns its place over time.
         </p>
       </div>
@@ -79,26 +84,26 @@
 
     <!-- 03 Full-Bleed Dark Visual Break (dramatic contrast on pure dark) -->
     <section class="full-bleed-break" aria-label="Featured studio portrait">
-      <div class="break-frame">
-        <img src="assets/hero-bulldog.jpg" alt="Studio portrait of an English bulldog seated against a deep oxblood-charcoal plaster wall">
+      <div class="break-frame" data-curtain>
+        <img src="assets/hero-bulldog.jpg" alt="Studio portrait of an English bulldog seated against a deep oxblood-charcoal plaster wall" data-break-parallax>
       </div>
     </section>
 
     <!-- 04 A Thoughtful Experience (2-column live metrics) -->
     <section class="thoughtful" id="about">
       <div class="container">
-        <h2 class="section-serif centered">A Thoughtful Experience</h2>
+        <h2 class="section-serif centered" data-reveal>A Thoughtful Experience</h2>
         <div class="metrics-two">
-          <div class="metric-block">
-            <span class="metric-figure">60 Plus</span>
+          <div class="metric-block" data-reveal>
+            <span class="metric-figure"><span data-count="60">60</span> Plus</span>
             <p class="metric-cap">MINUTES PER SESSION</p>
             <p class="metric-desc">
               Every experience includes a minimum of 60 minutes. If we need more time to create the right photographs, we keep going at no additional cost.
             </p>
           </div>
 
-          <div class="metric-block">
-            <span class="metric-figure">20 Plus</span>
+          <div class="metric-block" data-reveal style="--delay: 140ms">
+            <span class="metric-figure"><span data-count="20">20</span> Plus</span>
             <p class="metric-cap">EDITED PHOTOGRAPHS</p>
             <p class="metric-desc">
               Every experience includes a minimum of 20 professionally edited, high-resolution digital photographs. Every image meeting my artistic and technical standards is included, even beyond the guaranteed minimum.
@@ -112,10 +117,11 @@
     <section class="services-band" id="experiences">
       <div class="container">
         <div class="services-grid">
-          <article class="service-card">
+          <article class="service-card" data-tilt data-reveal>
             <h3 class="service-title">Pet Portraits - $300</h3>
             <div class="service-photo">
               <img src="assets/work-pet.jpg" alt="Fine art studio portrait of a greyhound in soft window light" loading="lazy">
+              <span class="tilt-sheen" aria-hidden="true"></span>
             </div>
             <div class="service-body">
               <p>Celebrate your dog's unique personality with a relaxed, professionally guided studio portrait experience. Whether your companion is playful, curious, or calm, every session creates images that reflect who they are.</p>
@@ -123,10 +129,11 @@
             </div>
           </article>
 
-          <article class="service-card">
+          <article class="service-card" data-tilt data-reveal style="--delay: 110ms">
             <h3 class="service-title">Portraits - $300</h3>
             <div class="service-photo">
               <img src="assets/work-portrait.jpg" alt="Editorial portrait of a woman in a dark wool turtleneck" loading="lazy">
+              <span class="tilt-sheen" aria-hidden="true"></span>
             </div>
             <div class="service-body">
               <p>Be serious. Be quiet. Be loud. Just don't be someone else. Your portrait experience is designed to reflect your real personality, not a trend, not a template, and never a version of yourself that isn't genuine.</p>
@@ -134,10 +141,11 @@
             </div>
           </article>
 
-          <article class="service-card">
+          <article class="service-card" data-tilt data-reveal style="--delay: 220ms">
             <h3 class="service-title">Couples - $300</h3>
             <div class="service-photo">
               <img src="assets/exp-couples.jpg" alt="Quiet editorial portrait of a couple near a studio window" loading="lazy">
+              <span class="tilt-sheen" aria-hidden="true"></span>
             </div>
             <div class="service-body">
               <p>Quiet, honest photographs built around the ease between two people. No stiff poses or forced direction, just natural light, space to settle in, and images that still feel true years later.</p>
@@ -151,7 +159,7 @@
     <!-- 06 Editorial Pull Quote (his exact calm stacked serif moment) -->
     <section class="quote-band">
       <div class="container">
-        <blockquote class="big-quote">
+        <blockquote class="big-quote" data-quote-reveal>
           THE GOAL IS NOT PERFECTION.<br>
           THE GOAL IS SOMETHING<br>
           WORTH LOOKING AT TWICE.
@@ -163,15 +171,29 @@
     <section class="gallery-band" id="portfolio" aria-label="Selected portfolio">
       <div class="gallery-grid">
         <div class="gallery-row row-a">
-          <div class="tile"><img src="assets/print-street.jpg" alt="Lone pedestrian crossing a misty brick avenue" loading="lazy"></div>
-          <div class="tile"><img src="assets/work-architecture.jpg" alt="Monochrome Midwest limestone architecture study" loading="lazy"></div>
-          <div class="tile"><img src="assets/behind-detail.jpg" alt="Close-up detail of a dog's eye in warm window light" loading="lazy"></div>
+          <button type="button" class="tile" data-curtain data-lightbox-src="assets/print-street.jpg" data-lightbox-alt="Lone pedestrian crossing a misty brick avenue" aria-label="View full photograph: Lone pedestrian crossing a misty brick avenue">
+            <img src="assets/print-street.jpg" alt="Lone pedestrian crossing a misty brick avenue" loading="lazy">
+          </button>
+          <button type="button" class="tile" data-curtain style="--delay: 90ms" data-lightbox-src="assets/work-architecture.jpg" data-lightbox-alt="Monochrome Midwest limestone architecture study" aria-label="View full photograph: Monochrome Midwest limestone architecture study">
+            <img src="assets/work-architecture.jpg" alt="Monochrome Midwest limestone architecture study" loading="lazy">
+          </button>
+          <button type="button" class="tile" data-curtain style="--delay: 180ms" data-lightbox-src="assets/behind-detail.jpg" data-lightbox-alt="Close-up detail of a dog's eye in warm window light" aria-label="View full photograph: Close-up detail of a dog's eye in warm window light">
+            <img src="assets/behind-detail.jpg" alt="Close-up detail of a dog's eye in warm window light" loading="lazy">
+          </button>
         </div>
         <div class="gallery-row row-b">
-          <div class="tile"><img src="assets/chris-portrait.jpg" alt="Candid monochrome portrait of Chris Eicher holding a rangefinder camera" loading="lazy"></div>
-          <div class="tile"><img src="assets/work-pet.jpg" alt="Fine art greyhound portrait against olive plaster" loading="lazy"></div>
-          <div class="tile"><img src="assets/exp-couples.jpg" alt="Editorial portrait of a couple by a tall window" loading="lazy"></div>
-          <div class="tile"><img src="assets/work-portrait.jpg" alt="Studio portrait of a woman in soft directional light" loading="lazy"></div>
+          <button type="button" class="tile" data-curtain data-lightbox-src="assets/chris-portrait.jpg" data-lightbox-alt="Candid monochrome portrait of Chris Eicher holding a rangefinder camera" aria-label="View full photograph: Candid monochrome portrait of Chris Eicher">
+            <img src="assets/chris-portrait.jpg" alt="Candid monochrome portrait of Chris Eicher holding a rangefinder camera" loading="lazy">
+          </button>
+          <button type="button" class="tile" data-curtain style="--delay: 80ms" data-lightbox-src="assets/work-pet.jpg" data-lightbox-alt="Fine art greyhound portrait against olive plaster" aria-label="View full photograph: Fine art greyhound portrait">
+            <img src="assets/work-pet.jpg" alt="Fine art greyhound portrait against olive plaster" loading="lazy">
+          </button>
+          <button type="button" class="tile" data-curtain style="--delay: 160ms" data-lightbox-src="assets/exp-couples.jpg" data-lightbox-alt="Editorial portrait of a couple by a tall window" aria-label="View full photograph: Editorial portrait of a couple">
+            <img src="assets/exp-couples.jpg" alt="Editorial portrait of a couple by a tall window" loading="lazy">
+          </button>
+          <button type="button" class="tile" data-curtain style="--delay: 240ms" data-lightbox-src="assets/work-portrait.jpg" data-lightbox-alt="Studio portrait of a woman in soft directional light" aria-label="View full photograph: Studio portrait of a woman">
+            <img src="assets/work-portrait.jpg" alt="Studio portrait of a woman in soft directional light" loading="lazy">
+          </button>
         </div>
       </div>
     </section>
@@ -179,33 +201,34 @@
     <!-- 08 The Print Collection (from Blueprint, styled in his exact quiet calm) -->
     <section class="prints-band" id="prints">
       <div class="container">
-        <div class="band-head">
+        <div class="band-head" data-reveal>
           <h2 class="section-serif">The Print Collection</h2>
           <a href="#contact" class="quiet-link">Explore Prints →</a>
         </div>
 
-        <figure class="prints-hero">
+        <figure class="prints-hero" data-tilt data-curtain>
           <img src="assets/print-gallery.jpg" alt="Large framed black-and-white architectural print hanging on a warm plaster wall" loading="lazy">
+          <span class="tilt-sheen" aria-hidden="true"></span>
         </figure>
 
         <div class="prints-subgrid">
-          <a href="#contact" class="print-cat">
-            <div class="print-cat-img">
+          <a href="#contact" class="print-cat" data-reveal>
+            <div class="print-cat-img" data-curtain>
               <img src="assets/work-architecture.jpg" alt="Architectural Studies" loading="lazy">
             </div>
             <div class="print-cat-row">
               <span>Architectural Studies</span>
-              <span>→</span>
+              <span class="cat-arrow">→</span>
             </div>
           </a>
 
-          <a href="#contact" class="print-cat">
-            <div class="print-cat-img">
+          <a href="#contact" class="print-cat" data-reveal style="--delay: 120ms">
+            <div class="print-cat-img" data-curtain>
               <img src="assets/print-street.jpg" alt="Street &amp; Observations" loading="lazy">
             </div>
             <div class="print-cat-row">
               <span>Street &amp; Observations</span>
-              <span>→</span>
+              <span class="cat-arrow">→</span>
             </div>
           </a>
         </div>
@@ -215,22 +238,23 @@
     <!-- 09 The Journal (Blueprint olive band, calm & uncluttered) -->
     <section class="journal-band" id="journal">
       <div class="container journal-grid">
-        <div class="journal-photo">
+        <div class="journal-photo" data-reveal>
           <h2 class="section-serif light">The Journal</h2>
-          <div class="journal-img-wrap">
+          <div class="journal-img-wrap" data-tilt data-curtain>
             <img src="assets/journal-prints.jpg" alt="Archival black-and-white photographic test prints and a brass loupe on linen" loading="lazy">
+            <span class="tilt-sheen" aria-hidden="true"></span>
           </div>
           <a href="#journal" class="quiet-link light">Explore the Journal →</a>
         </div>
 
         <div class="journal-entries">
-          <article class="entry">
+          <article class="entry" data-reveal>
             <h3>Preparing for an Unhurried Dog Portrait Session</h3>
             <p>A few simple things that help your dog settle into the studio before the camera ever comes up.</p>
             <a href="#journal" class="quiet-link light">Read Essay →</a>
           </article>
 
-          <article class="entry">
+          <article class="entry" data-reveal style="--delay: 120ms">
             <h3>Why Photographs Belong on Walls, Not Hard Drives</h3>
             <p>Notes on print paper, pacing a room, and choosing one image you still want to live with ten years from now.</p>
             <a href="#journal" class="quiet-link light">Read Essay →</a>
@@ -282,13 +306,26 @@
         </div>
       </div>
 
-      <div class="footer-anchor">
-        <p class="footer-wordmark">CHRIS EICHER</p>
+      <div class="footer-anchor" data-reveal>
+        <div class="mask-line">
+          <p class="footer-wordmark footer-rise">CHRIS EICHER</p>
+        </div>
         <p class="footer-serif">Photography</p>
         <p class="footer-copy">© 2026 Chris Eicher Photography. All Rights Reserved.</p>
       </div>
     </div>
   </footer>
+
+  <!-- Interactive Darkroom Lightbox -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photograph preview">
+    <button type="button" class="lb-close" aria-label="Close preview">Close</button>
+    <button type="button" class="lb-prev" aria-label="Previous photograph">←</button>
+    <figure class="lb-figure">
+      <img src="" alt="" id="lb-img">
+      <figcaption id="lb-caption"></figcaption>
+    </figure>
+    <button type="button" class="lb-next" aria-label="Next photograph">→</button>
+  </div>
 
   <script src="script.js"></script>
 </body>
